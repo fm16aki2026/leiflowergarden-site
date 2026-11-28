@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cultiva｜EV充電・キャンプ・直売の拠点</title>
+<meta name="description" content="発電所の電気でEVを充電できる拠点。キャンプ場と直売所を備えた「Cultiva」。2027年春開業予定（つくば・筑西・鹿沼・日光・豊橋ほか）。">
+<link rel="canonical" href="https://leiflowergarden.com/cultiva/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Cultiva｜EV充電・キャンプ・直売の拠点">
+<meta property="og:description" content="発電所の電気でEVを充電できる拠点。キャンプ場と直売所を備えた「Cultiva」。2027年春開業予定（つくば・筑西・鹿沼・日光・豊橋ほか）。">
+<meta property="og:url" content="https://leiflowergarden.com/cultiva/">
+<meta property="og:image" content="https://leiflowergarden.com/cultiva/img/pv.jpg">
+<link rel="icon" href="https://leiflowergarden.com/cultiva/img/logo.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700;900&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE 発電所のそばの寄り道。肩の力が抜けた、明るい温度
+   COLOUR 生成りの白地、炭の黒（主）、工事看板の黄（差し色）、芝の緑（副）
+   LAYOUT 全幅写真＋工事中バッジ → 4つの機能 → 発電所のそば → 拠点 → 工事の様子 → お知らせ */
+:root{color-scheme:light dark;--bg:light-dark(#fbfaf5,#111311);--ink:light-dark(#1f201c,#ecece6);--sub:light-dark(#575a50,#b0b3a8);--char:light-dark(#292a26,#0a0b09);--sun:#f2b705;--green:light-dark(#4d7a3a,#93c27c);--pale:light-dark(#f2f1e8,#1a1c18);--line:light-dark(#deddd2,#33352f);--card:light-dark(#ffffff,#171915)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.8 "Noto Sans JP",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Zen Kaku Gothic New","Noto Sans JP",sans-serif;line-height:1.2;margin:0;text-wrap:balance}
+h2{font-size:clamp(28px,4vw,42px);font-weight:900;word-break:keep-all;overflow-wrap:anywhere}
+h3{font-size:20px;font-weight:700}
+p{margin:0}
+a{color:inherit}
+img{max-width:100%;display:block}
+.wrap{max-width:1180px;margin:0 auto}
+.band{padding:clamp(48px,7vw,96px) max(5vw,16px)}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:.12em;color:var(--green);margin-bottom:12px}
+.lead{color:var(--sub);max-width:46em;margin-top:16px}
+.note{font-size:12px;color:var(--sub);margin-top:10px}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:6px 20px;flex-wrap:wrap;padding:10px max(5vw,16px)}
+.logo{font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900;font-size:21px;text-decoration:none;margin-right:auto;display:flex;align-items:center;gap:8px;letter-spacing:.02em}
+.logo img{height:40px;width:auto;display:block}
+nav a.l{text-decoration:none;font-size:15px;color:var(--sub);padding:6px 2px}
+nav a.l:hover{color:var(--green)}
+.btn{display:inline-block;background:var(--char);color:#fff;text-decoration:none;font-weight:700;padding:12px 22px;border-radius:999px}
+.uc{display:inline-flex;align-items:center;gap:8px;background:var(--sun);color:#292a26;font-weight:900;padding:8px 18px;border-radius:999px;border:2px dashed #292a26;font-family:"Zen Kaku Gothic New",sans-serif}
+.tape{height:14px;background:repeating-linear-gradient(-45deg,#f2b705 0 18px,#292a26 18px 36px)}
+.hero{position:relative;min-height:min(84vh,740px);display:grid;align-items:end;color:#fff}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05) 30%,rgba(0,0,0,.75))}
+.hero .in{position:relative;z-index:1;padding:0 max(5vw,16px) clamp(40px,7vw,80px)}
+.hero h1{font-size:clamp(34px,6vw,70px);font-weight:900;word-break:keep-all;margin-top:18px}
+.hero p{max-width:34em;margin-top:16px;font-size:17px}
+.hero .when{margin-left:10px;font-weight:700}
+.hero .cap{position:absolute;right:12px;bottom:8px;z-index:1;font-size:11px;opacity:.8}
+.feat{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:40px}
+.feat article{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.feat img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.feat .t{padding:18px 20px 22px;display:flex;flex-direction:column;gap:8px}
+.feat .no{font-size:12px;font-weight:900;letter-spacing:.12em;color:var(--green)}
+.feat p{font-size:15px;color:var(--sub)}
+.feat article.main{border:2px solid var(--sun)}
+.pale{background:var(--pale)}
+.split{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(24px,5vw,64px);align-items:center}
+.split img{border-radius:14px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.flow{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:24px;font-weight:700}
+.flow span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 16px}
+.flow i{font-style:normal;color:var(--sun);font-weight:900}
+.sites{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:36px}
+.site{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.site small{color:var(--sub);font-weight:700}
+.site h3{margin:4px 0 6px;font-size:22px}
+.site p{font-size:14px;color:var(--sub)}
+.site.more{border-style:dashed;display:flex;flex-direction:column;justify-content:center}
+.build{display:grid;grid-template-columns:2fr 1fr;gap:16px;margin-top:36px}
+.build figure{margin:0}
+.build img{width:100%;height:340px;object-fit:cover;border-radius:14px}
+.build figcaption{font-size:14px;color:var(--sub);margin-top:8px}
+.dark{background:var(--char);color:#f1f1ea}
+.dark .lead{color:#c3c4bb}
+.dark .eyebrow{color:var(--sun)}
+.contact{display:flex;justify-content:space-between;gap:24px;align-items:end;flex-wrap:wrap}
+.dark .btn{background:var(--sun);color:#292a26}
+footer{padding:28px max(5vw,16px);font-size:13px;color:var(--sub);border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media (max-width:980px){.feat{grid-template-columns:1fr 1fr}}
+@media (max-width:860px){
+ .split,.build{grid-template-columns:1fr}
+ .sites{grid-template-columns:1fr 1fr}
+ nav a.l{display:none}
+}
+@media (max-width:520px){.feat,.sites{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+ <a class="logo" href="#top" aria-label="Cultiva"><picture><source srcset="img/logo_w.png" media="(prefers-color-scheme: dark)"><img src="img/logo.png" alt="Cultiva" width="79" height="40"></picture></a>
+ <a class="l" href="#feature">できること</a>
+ <a class="l" href="#why">発電所のそば</a>
+ <a class="l" href="#sites">拠点</a>
+ <a class="l" href="#build">工事の様子</a>
+ <a class="btn" href="#contact">開業のお知らせ</a>
+</div></nav>
+<div class="tape" aria-hidden="true"></div>
+
+<header class="hero" id="top">
+ <img src="img/pv.jpg" alt="青空の下の自社の太陽光発電所">
+ <div class="in wrap">
+  <span class="uc">🚧 Under Construction</span><span class="when">2027年春から順次開業</span>
+  <h1>ちょっとだけ充電、<br>ちょっとひと休み。</h1>
+  <p>Cultivaは、発電所のそばにつくる寄り道の拠点です。EVを充電しながら、お弁当を広げて、地元の野菜やきのこを買って、そのまま泊まることもできます。</p>
+ </div>
+</header>
+
+<section class="band" id="feature"><div class="wrap">
+ <div class="eyebrow">WHAT YOU CAN DO</div>
+ <h2>充電の時間を、<br>寄り道の時間に。</h2>
+ <div class="feat">
+  <article class="main"><img src="img/shop.jpg" alt="太陽光の屋根の下に並ぶEV充電器のイメージ"><div class="t">
+   <span class="no">01</span><h3>EV充電</h3>
+   <p>発電所と蓄電池の電気で、EVを充電できます。一般のEVも、事業用の車両も。急がない日は、ちょっとだけ。</p>
+  </div></article>
+  <article><img src="img/charge.jpg" alt="CultivaBase ちょっとだけ充電、車の横でひと休みするイメージ"><div class="t">
+   <span class="no">02</span><h3>休憩所（お弁当広場）</h3>
+   <p>充電を待つあいだに、テーブルでお弁当を。屋外でゆっくりひと休みできる広場です。</p>
+  </div></article>
+  <article><img src="img/stand2.jpg" alt="太陽光パネルの屋根の直売所と、パネル付きの自動販売機のイメージ"><div class="t">
+   <span class="no">03</span><h3>直売所</h3>
+   <p>グループの農園で育てたきのこ、そば、山椒、観葉植物などを並べます。</p>
+  </div></article>
+  <article><img src="img/bento.jpg" alt="EVとキャンピングカーの横でBBQを楽しむイメージ"><div class="t">
+   <span class="no">04</span><h3>キャンプ場</h3>
+   <p>発電所のそばで、そのまま一泊。電気のある場所で、気軽に外遊びができます。</p>
+  </div></article>
+ </div>
+ <p class="note">画像はイメージです。拠点によって、できることは異なります。</p>
+</div></section>
+
+<section class="band pale" id="why"><div class="wrap split">
+ <div>
+  <div class="eyebrow">WHY HERE</div>
+  <h2>電気をつくる場所で、<br>電気を使う。</h2>
+  <p class="lead">Cultivaの拠点は、Handyグループの発電所のそばにあります。太陽の電気をためて、その場でEVに届ける。遠くへ送らず、つくった場所で使うのが、私たちの考え方です。</p>
+  <div class="flow"><span>太陽光発電</span><i>→</i><span>蓄電池</span><i>→</i><span>EV充電・広場・直売所</span></div>
+  <p style="margin-top:22px"><a href="https://handy-group.com/" target="_blank" rel="noopener">Handyグループについて →</a></p>
+ </div>
+ <img src="img/sun.jpg" alt="発電所のそばに咲くヒマワリ">
+</div></section>
+
+<section class="band" id="sites"><div class="wrap">
+ <div class="eyebrow">SITES</div>
+ <h2>拠点</h2>
+ <p class="lead">茨城・栃木・愛知の各地で準備を進めています。2027年春から、順次開業する予定です。</p>
+ <div class="sites">
+  <div class="site"><small>茨城県</small><h3>つくば市</h3><p>準備中</p></div>
+  <div class="site"><small>茨城県</small><h3>筑西市</h3><p>準備中</p></div>
+  <div class="site"><small>栃木県</small><h3>鹿沼市</h3><p>準備中</p></div>
+  <div class="site"><small>栃木県</small><h3>日光市</h3><p>準備中</p></div>
+  <div class="site"><small>愛知県</small><h3>豊橋市</h3><p>準備中</p></div>
+  <div class="site more"><h3>ほか</h3><p>順次、拠点を増やしていきます。</p></div>
+ </div>
+</div></section>
+
+<section class="band pale" id="build"><div class="wrap">
+ <div class="eyebrow">UNDER CONSTRUCTION</div>
+ <h2>ただいま、つくっています。</h2>
+ <p class="lead">小屋や資材置き場から、少しずつ形にしています。工事の様子は、このページでお知らせしていきます。</p>
+ <div class="build">
+  <figure><img src="img/build1.jpg" alt="建設中の小屋と資材置き場"><figcaption>小屋と資材置き場</figcaption></figure>
+  <figure><img src="img/build2.jpg" alt="建設中の小屋の外観"><figcaption>建設中の小屋</figcaption></figure>
+ </div>
+</div></section>
+
+<section class="band dark" id="contact"><div class="wrap contact">
+ <div>
+  <div class="eyebrow">NEWS</div>
+  <h2>開業のお知らせを、<br>お届けします。</h2>
+  <p class="lead">開業のお知らせをご希望の方、出店や充電のご相談は、メールでお気軽にどうぞ。</p>
+ </div>
+ <a class="btn" href="mailto:lei.flower.garden@gmail.com">lei.flower.garden@gmail.com</a>
+</div></section>
+<div class="tape" aria-hidden="true"></div>
+
+<footer><div class="wrap"><span>© Cultiva / Handyグループ</span><span>画像の一部はイメージです</span></div></footer>
+</body>
+</html>

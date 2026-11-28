@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lei Flower Garden｜Lei Green Energy</title>
+<meta name="description" content="太陽光パネルを屋根にした温室の園。観葉植物の療養・育て直しと、オフィスや店舗に緑の循環を届けるサービス。運営：Lei Green Energy">
+<link rel="canonical" href="https://leiflowergarden.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Lei Flower Garden｜Lei Green Energy">
+<meta property="og:description" content="太陽光パネルを屋根にした温室の園。観葉植物の療養・育て直しと、オフィスや店舗に緑の循環を届けるサービス。運営：Lei Green Energy">
+<meta property="og:url" content="https://leiflowergarden.com/">
+<meta property="og:image" content="https://leiflowergarden.com/img/hero.jpg">
+<link rel="icon" href="https://leiflowergarden.com/img/logo_lge.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700;900&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE 植物の療養所。穏やかで誠実、法人にも個人にも開いた温度
+   COLOUR 生成りの白地、葉の深緑（主）、温室の木の茶（副）、陽だまりの黄（差し色）
+   TYPE Zen Kaku Gothic New 900 見出し + Noto Sans JP 本文
+   LAYOUT 全幅の葉の写真 → 園 → 法人向け（療養・見守り・屋上）→ 違い → お店 → 会社 → 問い合わせ */
+:root{color-scheme:light dark;--bg:light-dark(#fbfaf6,#101612);--ink:light-dark(#18211b,#e6ede7);--sub:light-dark(#4d5b51,#a8b6ab);--green:light-dark(#2f5d43,#8fc0a0);--deep:light-dark(#1b2a21,#0b100d);--sun:#e8b53a;--pale:light-dark(#eef2ea,#18201b);--line:light-dark(#dcdfd4,#2f3a33);--card:light-dark(#ffffff,#151d18)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.8 "Noto Sans JP",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Zen Kaku Gothic New","Noto Sans JP",sans-serif;line-height:1.2;margin:0;text-wrap:balance}
+h2{font-size:clamp(28px,4vw,42px);font-weight:900;word-break:keep-all;overflow-wrap:anywhere}
+h3{font-size:20px;font-weight:700}
+p{margin:0}
+a{color:inherit}
+img{max-width:100%;display:block}
+.wrap{max-width:1180px;margin:0 auto}
+.band{padding:clamp(48px,7vw,96px) max(5vw,16px)}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:.12em;color:var(--green);margin-bottom:12px}
+.lead{color:var(--sub);max-width:46em;margin-top:16px}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:6px 20px;flex-wrap:wrap;padding:10px max(5vw,16px)}
+.logo{font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900;font-size:19px;text-decoration:none;margin-right:auto;display:flex;align-items:center;gap:8px}
+.logo img{height:32px;width:auto;display:block}
+@media (prefers-color-scheme:dark){.logo img{background:#fff;border-radius:50%;padding:2px}}
+nav a.l{text-decoration:none;font-size:15px;color:var(--sub);padding:6px 2px}
+nav a.l:hover{color:var(--green)}
+.btn{display:inline-block;background:var(--green);color:#fff;text-decoration:none;font-weight:700;padding:12px 22px;border-radius:999px}
+.btn.ghost{background:transparent;color:inherit;border:1.5px solid currentColor}
+.hero{position:relative;min-height:min(86vh,760px);display:grid;align-items:end;color:#fff}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,20,14,.05) 30%,rgba(10,20,14,.78))}
+.hero .in{position:relative;z-index:1;padding:0 max(5vw,16px) clamp(40px,7vw,80px)}
+.hero h1{font-size:clamp(36px,6.4vw,76px);font-weight:900;word-break:keep-all}
+.hero p{max-width:34em;margin-top:18px;font-size:17px}
+.hero .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.hero .acts .ghost{color:#fff}
+.split{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(24px,5vw,64px);align-items:center}
+.split img{border-radius:14px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}
+.facts div{border-top:2px solid var(--green);padding-top:10px}
+.facts b{display:block;font-family:"Zen Kaku Gothic New",sans-serif;font-size:18px}
+.facts span{font-size:14px;color:var(--sub)}
+.pale{background:var(--pale)}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px}
+.svc article{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.svc img{aspect-ratio:3/2;object-fit:cover;width:100%}
+.svc .t{padding:20px 22px 24px;display:flex;flex-direction:column;gap:10px}
+.svc .no{font-size:12px;font-weight:700;letter-spacing:.12em;color:var(--green)}
+.svc p{font-size:15px;color:var(--sub)}
+.svc ul{margin:4px 0 0;padding-left:1.2em;font-size:14.5px}
+.loop{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:40px;counter-reset:s}
+.loop div{position:relative;padding:20px 22px;border:1px solid var(--line);background:var(--card)}
+.loop div+div{border-left:none}
+.loop div:first-child{border-radius:14px 0 0 14px}
+.loop div:last-child{border-radius:0 14px 14px 0}
+.loop div::before{counter-increment:s;content:"0" counter(s);display:block;font-weight:900;font-family:"Zen Kaku Gothic New",sans-serif;color:var(--sun);font-size:22px}
+.loop b{display:block;margin:4px 0}
+.loop span{font-size:14px;color:var(--sub)}
+.cmp{width:100%;border-collapse:collapse;margin-top:32px;font-size:15px;background:var(--card);border-radius:14px;overflow:hidden}
+.cmp th,.cmp td{padding:14px 16px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.cmp thead th{background:var(--deep);color:#fff;font-weight:700}
+.cmp thead th:last-child{background:var(--green)}
+.cmp td:first-child{font-weight:700;white-space:nowrap}
+.cmp td:last-child{font-weight:500}
+.key{margin-top:24px;font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900;font-size:clamp(20px,2.6vw,26px)}
+.key em{font-style:normal;color:var(--green)}
+.shops{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:36px}
+.shop{border:1px solid var(--line);border-radius:14px;padding:26px;background:var(--card);display:flex;flex-direction:column;gap:12px;text-decoration:none}
+.shop:hover{border-color:var(--green)}
+.shop small{color:var(--sub)}
+.shop .go{margin-top:auto;font-weight:700;color:var(--green)}
+dl.co{display:grid;grid-template-columns:9em 1fr;margin:28px 0 0;border-top:1px solid var(--line)}
+dl.co dt,dl.co dd{margin:0;padding:14px 4px;border-bottom:1px solid var(--line)}
+dl.co dt{font-weight:700;color:var(--sub)}
+.dark{background:var(--deep);color:#eef3ee}
+.dark .lead{color:#b9c6bc}
+.dark .eyebrow{color:var(--sun)}
+.contact{display:flex;justify-content:space-between;gap:24px;align-items:end;flex-wrap:wrap}
+footer{padding:28px max(5vw,16px);font-size:13px;color:var(--sub);border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.lab{display:grid;grid-template-columns:1fr 1.6fr;gap:20px;margin-top:40px;align-items:stretch}
+.lab figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.lab img{width:100%;height:280px;object-fit:cover}
+.lab figure.s img{object-fit:contain;background:#1a1a1a}
+.lab figcaption{padding:12px 16px;font-size:14px;color:var(--sub)}
+.lab figcaption b{color:var(--ink);display:block}
+@media (max-width:860px){.lab{grid-template-columns:1fr}}
+@media (max-width:860px){
+ .split,.shops{grid-template-columns:1fr}
+ .svc{grid-template-columns:1fr}
+ .loop{grid-template-columns:1fr 1fr}
+ .loop div{border:1px solid var(--line)!important;border-radius:0!important}
+ .facts{grid-template-columns:1fr}
+ nav a.l{display:none}
+ dl.co{grid-template-columns:1fr}
+ dl.co dt{border-bottom:none;padding-bottom:0}
+ .cmp td:first-child{white-space:normal}
+}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+ <a class="logo" href="#top"><img src="img/logo_lge.png" alt="LGE（レイグリーンエナジー）" width="30" height="32">Lei Flower Garden</a>
+ <a class="l" href="#garden">園について</a>
+ <a class="l" href="#business">法人のお客様へ</a>
+ <a class="l" href="#shop">お店</a>
+ <a class="l" href="#company">会社概要</a>
+ <a class="btn" href="#contact">ご相談</a>
+</div></nav>
+
+<header class="hero" id="top">
+ <img src="img/hero.jpg" alt="温室で大きく葉を広げる観葉植物">
+ <div class="in wrap">
+  <h1>太陽の力を、<br>緑の力へ。</h1>
+  <p>Lei Flower Gardenは、太陽光パネルを屋根にした温室の園です。オフィスや店舗で疲れた植物を迎え入れ、ゆっくり整えて、また現場へ送り出します。</p>
+  <div class="acts"><a class="btn" href="#business">法人向けサービス</a><a class="btn ghost" href="#shop">お店を見る</a></div>
+ </div>
+</header>
+
+<section class="band" id="garden"><div class="wrap split">
+ <div>
+  <div class="eyebrow">ABOUT THE GARDEN</div>
+  <h2>太陽の電気で、<br>植物を育てる園。</h2>
+  <p class="lead">温室の屋根は太陽光パネルです。強すぎる日差しをやわらげ、つくった電気で温室の環境を整えます。これからは、量をつくる生産から、弱った株を回復させる「療養」と、一鉢ずつ仕立てる「一点物」に軸足を移していきます。</p>
+  <div class="facts">
+   <div><b>観葉植物</b><span>療養・育て直し・一点物</span></div>
+   <div><b>苔・水辺の植物</b><span>苔、アヌビアスなど</span></div>
+   <div><b>錦鯉・メダカ</b><span>ご希望に応じて出荷</span></div>
+  </div>
+ </div>
+ <img src="img/greenhouse.jpg" alt="太陽光パネルを屋根にした温室に並ぶ鉢植え">
+</div></section>
+
+<section class="band pale" id="business"><div class="wrap">
+ <div class="eyebrow">FOR BUSINESS</div>
+ <h2>オフィスにも、<br>緑の循環を。</h2>
+ <p class="lead">オフィスや店舗の植物は、弱ると新しい株に交換されるのが一般的です。私たちは、見守りと療養の仕組みで、植物を育て直して使い続けます。</p>
+ <div class="svc">
+  <article><img src="img/leaves.jpg" alt="元気を取り戻した観葉植物の葉"><div class="t">
+   <span class="no">01</span><h3>植物の療養所</h3>
+   <p>弱った株を引き取り、温室で回復させて、次の交換用としてお戻しします。</p>
+   <ul><li>新しい株の仕入れと廃棄を減らせる</li><li>2セットで回し、現場は常に元気な緑に</li></ul>
+  </div></article>
+  <article><img src="img/iot.jpg" alt="小型の太陽光パネルとセンサーを付けた鉢植え"><div class="t">
+   <span class="no">02</span><h3>見守りIoT</h3>
+   <p>鉢のセンサーが土の乾き・光・温度を記録し、弱り始めを枯れる前にお知らせします。</p>
+   <ul><li>必要な鉢にだけ伺うので巡回が減る</li><li>植物の状態を数字で報告できる</li></ul>
+  </div></article>
+  <article><img src="img/pv.jpg" alt="青空の下に並ぶ太陽光パネル"><div class="t">
+   <span class="no">03</span><h3>屋上の緑化と発電</h3>
+   <p>太陽光パネルを屋根にしたパーゴラで、屋上に日陰の緑と電気をつくります。</p>
+   <ul><li>電気設備はグループのハンディ合同会社</li><li>構造・設計は建築士のパートナーと連携</li></ul>
+  </div></article>
+ </div>
+
+
+ <div class="lab">
+  <figure class="s"><img src="img/sensor.jpg" alt="自作の見守りセンサーの基板"><figcaption><b>自社で開発している見守りセンサー</b>土の乾き・光・温度を測り、クラウドに送ります。</figcaption></figure>
+  <figure><img src="img/nft.jpg" alt="センサーとカメラで管理している水耕・アクアポニクスの設備"><figcaption><b>現場で動いているIoT</b>水耕・アクアポニクスの設備を、センサーとカメラで遠隔管理しています。この仕組みを室内の植物向けに小さくします。</figcaption></figure>
+ </div>
+
+ <div class="loop" aria-label="療養の流れ">
+  <div><b>見守る</b><span>センサーが弱り始めを知らせる</span></div>
+  <div><b>引き取る</b><span>元気な株と入れ替える</span></div>
+  <div><b>療養する</b><span>太陽光温室で育て直す</span></div>
+  <div><b>戻す</b><span>次の交換用として現場へ</span></div>
+ </div>
+
+ <table class="cmp">
+  <thead><tr><th></th><th>一般的なレンタルグリーン</th><th>Lei Flower Garden</th></tr></thead>
+  <tbody>
+   <tr><td>管理</td><td>毎月の定期巡回</td><td>センサーで見守り、必要なときだけ伺う</td></tr>
+   <tr><td>異変への対応</td><td>お客様が気付いて連絡</td><td>枯れる前にこちらからお知らせ</td></tr>
+   <tr><td>交換した株</td><td>行き先が見えない</td><td>温室で療養させ、現場へ戻す</td></tr>
+   <tr><td>価値</td><td>緑を置く</td><td>植物と環境の状態を数字で示せる</td></tr>
+  </tbody>
+ </table>
+ <p class="key">巡回型から<em>見守り型</em>へ。交換から<em>療養</em>へ。</p>
+</div></section>
+
+<section class="band" id="shop"><div class="wrap">
+ <div class="eyebrow">SHOP</div>
+ <h2>園の植物を、お届けします。</h2>
+ <p class="lead">療養を終えた一点物の観葉植物や、苔、苗などを販売しています。</p>
+ <div class="shops">
+  <a class="shop" href="https://shop.lei-fg.com" target="_blank" rel="noopener"><small>公式ショップ</small><h3>Lei Flower Garden（BASE）</h3><p>園から直接お届けする公式ショップです。</p><span class="go">ショップを見る →</span></a>
+  <a class="shop" href="https://www.amazon.co.jp/s?me=A1NB2CWJAA9N69" target="_blank" rel="noopener"><small>Amazon</small><h3>LeiFlowerGarden（Amazon店）</h3><p>Amazonでもお買い求めいただけます。</p><span class="go">Amazonで見る →</span></a>
+ </div>
+</div></section>
+
+<section class="band pale" id="company"><div class="wrap split">
+ <div>
+  <div class="eyebrow">COMPANY</div>
+  <h2>会社概要</h2>
+  <dl class="co">
+   <dt>運営会社</dt><dd>Lei Green Energy（LGE）</dd>
+   <dt>屋号</dt><dd>Lei Flower Garden</dd>
+   <dt>事業内容</dt><dd>観葉植物・苔などの生産と販売／法人向け植物の療養・見守りサービス／屋上緑化</dd>
+   <dt>グループ</dt><dd>ハンディ合同会社（電気・エネルギー）、株式会社茸成（農業）ほか<br><a href="https://handy-group.com" target="_blank" rel="noopener">handy-group.com</a></dd>
+  </dl>
+ </div>
+ <img src="img/moss.jpg" alt="星のように広がる苔">
+</div></section>
+
+<section class="band dark" id="contact"><div class="wrap contact">
+ <div>
+  <div class="eyebrow">CONTACT</div>
+  <h2>小さなご相談から、どうぞ。</h2>
+  <p class="lead">オフィスの植物のこと、屋上の使い道のこと、お気軽にご相談ください。</p>
+ </div>
+ <a class="btn" href="mailto:lei.flower.garden@gmail.com">lei.flower.garden@gmail.com</a>
+</div></section>
+
+<footer><div class="wrap"><span>© Lei Green Energy / Lei Flower Garden</span><span>写真はグループの現場で撮影したものです</span></div></footer>
+</body>
+</html>
