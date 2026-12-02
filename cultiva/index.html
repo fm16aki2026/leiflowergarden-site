@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Cultiva｜EV充電・キャンプ・直売の拠点</title>
-<meta name="description" content="発電所の電気でEVを充電できる拠点。キャンプ場と直売所を備えた「Cultiva」。2027年春開業予定（つくば・筑西・鹿沼・日光・豊橋ほか）。">
+<meta name="description" content="発電所の電気でEVを充電できる拠点。畑のそばのキャンプ場（収穫体験・BBQ）と直売所を備えた「Cultiva」。2027年春開業予定（つくば・筑西・鹿沼・日光・豊橋ほか）。">
 <link rel="canonical" href="https://lei-fg.com/cultiva/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Cultiva｜EV充電・キャンプ・直売の拠点">
-<meta property="og:description" content="発電所の電気でEVを充電できる拠点。キャンプ場と直売所を備えた「Cultiva」。2027年春開業予定（つくば・筑西・鹿沼・日光・豊橋ほか）。">
+<meta property="og:description" content="発電所の電気でEVを充電できる拠点。畑のそばのキャンプ場（収穫体験・BBQ）と直売所を備えた「Cultiva」。2027年春開業予定（つくば・筑西・鹿沼・日光・豊橋ほか）。">
 <meta property="og:url" content="https://lei-fg.com/cultiva/">
 <meta property="og:image" content="https://lei-fg.com/cultiva/img/pv.jpg">
 <link rel="icon" href="https://lei-fg.com/cultiva/img/logo.png">
@@ -84,7 +84,23 @@ nav a.l:hover{color:var(--green)}
 .dark .btn{background:var(--sun);color:#292a26}
 footer{padding:28px max(5vw,16px);font-size:13px;color:var(--sub);border-top:1px solid var(--line)}
 footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-@media (max-width:980px){.feat{grid-template-columns:1fr 1fr}}
+.camp-photos{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:200px 200px;gap:12px;margin-top:36px}
+.camp-photos figure{margin:0;position:relative;overflow:hidden;border-radius:14px}
+.camp-photos figure:first-child{grid-row:span 2}
+.camp-photos img{width:100%;height:100%;object-fit:cover}
+.camp-photos figcaption{position:absolute;left:10px;bottom:8px;font-size:12px;color:#fff;background:rgba(0,0,0,.45);padding:2px 10px;border-radius:999px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.tags span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-weight:700;font-size:14px}
+.info{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.box h3{font-size:17px;margin-bottom:10px}
+.box dl{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;margin:0;font-size:15px}
+.box dt{color:var(--sub)}
+.box dd{margin:0;font-weight:700}
+.box ul{margin:0;padding-left:1.2em;font-size:15px}
+.box .off{margin-top:12px;font-size:14px;background:color-mix(in srgb,var(--sun) 22%,transparent);padding:8px 12px;border-radius:10px}
+@media (max-width:980px){.feat{grid-template-columns:1fr 1fr}.info{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){.camp-photos{grid-template-columns:1fr 1fr;grid-template-rows:220px 150px 150px}.camp-photos figure:first-child{grid-column:span 2;grid-row:auto}.info{grid-template-columns:1fr}}
 @media (max-width:860px){
  .split,.build{grid-template-columns:1fr}
  .sites{grid-template-columns:1fr 1fr}
@@ -98,6 +114,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 <nav><div class="wrap">
  <a class="logo" href="#top" aria-label="Cultiva"><picture><source srcset="img/logo_w.png" media="(prefers-color-scheme: dark)"><img src="img/logo.png" alt="Cultiva" width="79" height="40"></picture></a>
  <a class="l" href="#feature">できること</a>
+ <a class="l" href="#camp">キャンプ</a>
  <a class="l" href="#why">発電所のそば</a>
  <a class="l" href="#sites">拠点</a>
  <a class="l" href="#build">工事の様子</a>
@@ -138,7 +155,29 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
  <p class="note">画像はイメージです。拠点によって、できることは異なります。</p>
 </div></section>
 
-<section class="band pale" id="why"><div class="wrap split">
+<section class="band pale" id="camp"><div class="wrap">
+ <div class="eyebrow">FARM CAMPING</div>
+ <h2>畑のとなりで、<br>とって、焼いて、泊まる。</h2>
+ <p class="lead">Cultivaのキャンプ場は、グループの畑のすぐそば。車を横づけできるオートサイトで、野菜の収穫体験と、とれたての野菜でのバーベキューが楽しめます。ワンちゃんと一緒にどうぞ。</p>
+ <div class="tags"><span>オートサイト</span><span>野菜の収穫体験</span><span>とれたて野菜でBBQ</span><span>ドッグラン</span><span>農作業のお手伝い</span></div>
+ <div class="camp-photos">
+  <figure><img src="img/camp_harvest.jpg" alt="畑でミニトマトを収穫している手元" loading="lazy"><figcaption>ミニトマトの収穫</figcaption></figure>
+  <figure><img src="img/camp_tomato.jpg" alt="太陽光の架台の下でミニトマトを収穫する人" loading="lazy"><figcaption>発電所の下の畑</figcaption></figure>
+  <figure><img src="img/camp_garden.jpg" alt="木枠の菜園が並ぶ区画" loading="lazy"><figcaption>木枠の菜園</figcaption></figure>
+  <figure><img src="img/camp_site.jpg" alt="森に囲まれた太陽光発電所のそばの広い区画" loading="lazy"><figcaption>森のそばの区画</figcaption></figure>
+  <figure><img src="img/camp_rows.jpg" alt="太陽光の架台の下で畝に野菜を育てている畑" loading="lazy"><figcaption>季節の野菜の畝</figcaption></figure>
+ </div>
+ <div class="info">
+  <div class="box"><h3>利用時間</h3><dl><dt>日帰り</dt><dd>10:00〜16:00</dd><dt>宿泊</dt><dd>14:00〜翌10:00</dd></dl></div>
+  <div class="box"><h3>料金（1サイト）</h3><dl><dt>日帰り</dt><dd>平日 2,000円／土日祝 2,500円</dd><dt>宿泊</dt><dd>平日 4,000円／土日祝 4,500円</dd></dl>
+   <p class="off">畑仕事を手伝っていただくと、合計から1,000円引き。</p></div>
+  <div class="box"><h3>追加料金</h3><ul><li>テント設置 +500円</li><li>5人を超える場合 1人 +500円</li><li>車2台目から +500円</li></ul></div>
+ </div>
+ <div class="box" style="margin-top:16px"><h3>ご利用のお願い</h3><ul><li>直火は禁止です。ゴミは持ち帰りをお願いします。</li><li>ペットのフンは持ち帰ってください。</li><li>大声や大音量の音楽・演奏はご遠慮ください。</li><li>キャンセルは前日まで無料、当日は料金の100%をいただきます。</li></ul></div>
+ <p class="note">試験運用時の内容です。開業時に変わる場合があります。ご予約は準備中です。畑仕事の内容は時期で変わるので、メールでお問い合わせください。</p>
+</div></section>
+
+<section class="band" id="why"><div class="wrap split">
  <div>
   <div class="eyebrow">WHY HERE</div>
   <h2>電気をつくる場所で、<br>電気を使う。</h2>
@@ -149,7 +188,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
  <img src="img/sun.jpg" alt="発電所のそばに咲くヒマワリ">
 </div></section>
 
-<section class="band" id="sites"><div class="wrap">
+<section class="band pale" id="sites"><div class="wrap">
  <div class="eyebrow">SITES</div>
  <h2>拠点</h2>
  <p class="lead">茨城・栃木・愛知の各地で準備を進めています。2027年春から、順次開業する予定です。</p>
@@ -163,7 +202,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
  </div>
 </div></section>
 
-<section class="band pale" id="build"><div class="wrap">
+<section class="band" id="build"><div class="wrap">
  <div class="eyebrow">UNDER CONSTRUCTION</div>
  <h2>ただいま、つくっています。</h2>
  <p class="lead">小屋や資材置き場から、少しずつ形にしています。工事の様子は、このページでお知らせしていきます。</p>
